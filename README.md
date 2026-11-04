@@ -14,10 +14,10 @@
 
 <br />
 
-[![Blog](https://img.shields.io/badge/Blog-yinshaoze.github.io-0969da?style=flat-square&logo=githubpages&logoColor=white)](https://yinshaoze.github.io)
+[![Blog](https://img.shields.io/badge/Blog-yinshaoze.github.io-0969da?style=flat-square&logoColor=white)](https://yinshaoze.github.io)
 [![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyinshaoze&query=%24.public_repos&label=repositories&color=24292f&style=flat-square&logo=github&logoColor=white)](https://github.com/yinshaoze?tab=repositories)
 [![Followers](https://img.shields.io/github/followers/yinshaoze?label=followers&style=flat-square&color=6e7681)](https://github.com/yinshaoze)
-[![Visitors](https://komarev.com/ghpvc/?username=yinshaoze&label=visitors&color=6e7681&style=flat-square)](https://github.com/yinshaoze)
+[![Visitors](https://komarev.com/ghpvc/?username=yinshaoze&label=Visitors&style=flat-square)](https://github.com/yinshaoze)
 
 </div>
 
