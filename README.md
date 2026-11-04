@@ -51,11 +51,11 @@
 | 项目 | 一句话 | 技术 |
 | :-- | :-- | :-- |
 | **[zmxy-lx](https://github.com/yinshaoze/zmxy-lx)** | 《造梦西游3》离线版启动器：免浏览器、免登录，本地拉起 Flash Player 直接玩，存档、点券和商店消费都走本地 | `Python` `Flash` |
-| **[uri2xray](https://github.com/yinshaoze/uri2xray)** | 纯 C++17 的命令行工具，把 vless / vmess / ss / ssr / trojan / hysteria2 / wireguard 等节点链接一键转成 Xray 能直接跑的 `config.json` | `C++17` |
+| **[uri2xray](https://github.com/yinshaoze/uri2xray)** | 纯 C++17 的命令行工具，把 vless / vmess / ss / ssr / trojan / hysteria2 / wireguard 等节点链接一键转成 Xray 能直接跑的 `config.json` | `C++` |
 | **[EPL_IDE](https://github.com/yinshaoze/EPL_IDE)** | 易语言的 IDE 环境，主要用 C 和 Pascal 实现，想给中文编程补一套顺手的开发环境 | `C` `Pascal` |
 | **[OpenList-Web](https://github.com/yinshaoze/OpenList-Web)** | OpenList 的 Web 前端，自托管文件列表的另一张脸 | `TypeScript` |
-| **[DiskLock](https://github.com/yinshaoze/DiskLock)** | 硬盘锁芯，用汇编写的底层小东西 | `Assembly` |
-| **[163MusicPlayListDownload](https://github.com/yinshaoze/163MusicPlayListDownload)** | 网易云音乐歌单下载 | — |
+| **[DiskLock](https://github.com/yinshaoze/DiskLock)** | 硬盘锁芯，用汇编写的底层小东西 | `ASM` |
+| **[163MusicPlayListDownload](https://github.com/yinshaoze/163MusicPlayListDownload)** | 网易云音乐歌单下载 | `易语言` |
 
 ## 其他项目
 
