@@ -1,5 +1,5 @@
 <!--
-  Satores19 / yinshaoze 的 GitHub 个人主页
+  yinshaoze 的 GitHub 个人主页
   用法：新建一个与用户名同名的仓库 yinshaoze/yinshaoze（Public），
        把本文件命名为 README.md 放到仓库根目录，提交后就会显示在个人主页顶部。
 -->
@@ -8,7 +8,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/64401074?v=4" width="116" alt="Satores19" />
 
-### Satores19 · yinshaoze
+### yinshaoze
 
 <sub>把东西拆开，看看它到底怎么跑。</sub>
 
@@ -23,7 +23,7 @@
 
 ## 你好 👋
 
-我是 **Satores19**（GitHub: [yinshaoze](https://github.com/yinshaoze)）。主要写 **C / C++**，也常用 Python、TypeScript、Dart、Go 和 PHP，需要的时候会摸一点汇编，或者用易语言写点东西。比起“大而全”，我更喜欢做**刚好能解决自己问题**的小工具——双击就能跑、少点几步、把麻烦事变成一行命令。
+我是 **yinshaoze**（GitHub: [yinshaoze](https://github.com/yinshaoze)）。主要写 **C / C++**，也常用 Python、TypeScript、Dart、Go 和 PHP，需要的时候会摸一点汇编，或者用易语言写点东西。比起“大而全”，我更喜欢做**刚好能解决自己问题**的小工具——双击就能跑、少点几步、把麻烦事变成一行命令。
 
 现在主要在折腾这几件事：
 
